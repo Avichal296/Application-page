@@ -1,12 +1,12 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import ApplicationsTable from "./Pages/ApplicationTable";
+import ApplicationConsole from "./Pages/ApplicationConsole";
 import ApplicationDetails from "./Pages/ApplicationDetails";
 
 export default function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<ApplicationsTable />} />
+        <Route path="/" element={<ApplicationConsole />} />
         <Route path="/applications/:id" element={<ApplicationDetails />} />
       </Routes>
     </BrowserRouter>
